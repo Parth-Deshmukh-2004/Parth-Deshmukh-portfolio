@@ -1,0 +1,11 @@
+{
+  "name": "parth-deshmukh-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static portfolio website for Parth Vinod Deshmukh",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "build": "node scripts/build.mjs",
+    "preview": "python3 -m http.server 3000 --directory dist"
+  }
+}
