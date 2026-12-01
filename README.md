@@ -12,7 +12,7 @@ A responsive, static personal portfolio for Parth Vinod Deshmukh. It is intentio
 
 ## Personalize before publishing
 
-The email address and phone number are taken from the supplied resume. The LinkedIn and GitHub buttons intentionally point to the platform homepages because the resume did not include profile URLs. Update the two social `href` values in `index.html` with Parth’s exact profile URLs before publishing.
+The email address and phone number are taken from the supplied resume. The LinkedIn and GitHub buttons point to Parth's exact profile URLs.
 
 ## Run locally
 
